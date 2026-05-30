@@ -1,0 +1,13 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import MenuSection from '@/components/blocks/menu-section/menu-section'
+import { menuData } from '@/assets/data/menu'
+
+const pageTitle = 'Menú - Sabores del Valle'
+const pageDescription = 'Explora nuestro menú categorizado con los mejores platos de la casa'
+const pageKeywords = 'menú restaurante, carta de comidas, platos típicos'
+---
+
+<Layout title={pageTitle} description={pageDescription} keywords={pageKeywords}>
+  <MenuSection menuData={menuData} client:load />
+</Layout>

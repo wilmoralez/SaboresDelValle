@@ -1,18 +1,18 @@
 export const footerData = [
   {
-    title: 'About Us',
+    title: 'Acerca de Nosotros',
     href: '#about-us'
   },
   {
-    title: 'Testimonials',
+    title: 'Testimonios',
     href: '#testimonials'
   },
   {
-    title: 'Contact Us',
+    title: 'Contactanos',
     href: '#contact-us'
   },
   {
-    title: 'Offers',
+    title: 'Ofertas',
     href: '#offers'
   }
 ]

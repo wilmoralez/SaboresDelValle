@@ -2,19 +2,32 @@ import type { NavigationSection } from '@/components/blocks/menu-navigation'
 
 export const navigationData: NavigationSection[] = [
   {
-    title: 'About Us',
+    title: 'Acerca de Nosotros',
     href: '#about-us'
   },
   {
-    title: 'Testimonials',
+    title: 'Testimonios',
     href: '#testimonials'
   },
   {
-    title: 'Contact Us',
+    title: 'Contactanos',
     href: '#contact-us'
   },
   {
-    title: 'Offers',
+    title: 'Ofertas',
     href: '#offers'
+  },
+    {
+    title: 'Menu',
+    href: '#menu-section'
+  },
+  {
+    title: 'Galería',
+    href: '#gallery'
+  },
+  {
+    title: 'Contacto',
+    href: '#contact'
   }
+
 ]

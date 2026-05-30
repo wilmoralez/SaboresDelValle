@@ -1,26 +1,26 @@
 export const newItems = [
   {
     img: '/images/new-items/new-items-01.webp',
-    alt: 'Lemon Herb Grilled Salmon',
-    title: 'Lemon Herb Grilled Salmon',
+    alt: 'Salmón a la parrilla con limón y hierbas',
+    title: 'Salmón a la parrilla con limón y hierbas',
     description:
-      'Delight in the perfect balance of zesty lemon and savoury herbs, beautifully paired with a fresh garden salad.',
+      'Disfruta del equilibrio perfecto entre el limón cítrico y las hierbas aromáticas, acompañado de una fresca ensalada de jardín.',
     blogLink: '#'
   },
   {
     img: '/images/new-items/new-items-02.webp',
-    alt: 'Spicy Mango Chicken',
-    title: 'Spicy Mango Chicken',
+    alt: 'Pollo picante con mango',
+    title: 'Pollo picante con mango',
     description:
-      'A sweet and spicy fusion of tender chicken breast combined with ripe mango and a delightful chili kick.',
+      'Una fusión dulce y picante de tierna pechuga de pollo combinada con mango maduro y un toque delicioso de chile.',
     blogLink: '#'
   },
   {
     img: '/images/new-items/new-items-03.webp',
-    alt: 'Vegetarian Tempeh Stir Fry',
-    title: 'Vegetarian Tempeh Stir Fry',
+    alt: 'Salteado de tempeh vegetariano',
+    title: 'Salteado de tempeh vegetariano',
     description:
-      'A healthy, hearty and nutritious dish featuring tempeh, fresh seasonal vegetables, and a light, flavourful sauce.',
+      'Un plato saludable, contundente y nutritivo con tempeh, vegetales frescos de temporada y una salsa ligera y sabrosa.',
     blogLink: '#'
   }
 ]

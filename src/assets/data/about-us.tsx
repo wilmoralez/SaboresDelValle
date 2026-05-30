@@ -4,21 +4,21 @@ export const stats = [
   {
     icon: SparklesIcon,
     value: '20+',
-    description: ['Years of Culinary', 'Expertise']
+    description: ['Años de', 'Experiencia Culinaria']  // Años de experiencia culinaria
   },
   {
     icon: ChefHat,
     value: '70+',
-    description: ['Signature Dishes', 'Perfected']
+    description: ['Platos', 'Signature Perfeccionados']  // Platos signature perfeccionados
   },
   {
     icon: Users,
     value: '500+',
-    description: ['Happy Guests', 'Every Month']
+    description: ['Clientes Felices', 'Cada Mes']  // Clientes felices cada mes
   },
   {
     icon: Trophy,
     value: '25',
-    description: ['Prestigious', 'Culinary Awards']
+    description: ['Premios', 'Culinarios Prestigiosos']  // Premios culinarios prestigiosos
   }
 ]

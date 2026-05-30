@@ -2,22 +2,22 @@ import { Clock8Icon, MapPinIcon, Mail, PhoneIcon } from 'lucide-react'
 
 export const contactInfo = [
   {
-    title: 'Open Hours',
+    title: 'Horario de atención',
     icon: Clock8Icon,
-    description: 'Monday-Friday\n8:00 am to 5:00 pm'
+    description: 'Lunes a viernes\n8:00 am a 5:00 pm'
   },
   {
-    title: 'Our Address',
+    title: 'Nuestra dirección',
     icon: MapPinIcon,
-    description: '802 Perston Rd,Maine\n96812, USA'
+    description: '802 Colonia Bendecida\n96812, Residencial Saltadilla, Narnia.'
   },
   {
-    title: 'Email',
+    title: 'Correo electrónico',
     icon: Mail,
-    description: 'info@seliziakitchen.com'
+    description: 'info@bendiciones.com'
   },
   {
-    title: 'Phone',
+    title: 'Teléfono',
     icon: PhoneIcon,
     description: '+1 (123) 456-7890'
   }
