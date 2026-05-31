@@ -98,7 +98,7 @@ const HeroSection = ({ menudata }: { menudata: MenuData[] }) => {
             </h1>
 
             <p className='text-muted-foreground max-w-xl text-xl max-lg:text-center'>
-             Bienvenido al restaurante que te brinda la mejor experiencia culinaria nacional e internacional.
+             Bienvenido al restaurante que te brinda la mejor experiencia culinaria nacional.
              ¡Prueba lo que tenemos para tí!
             </p>
 
@@ -118,7 +118,7 @@ const HeroSection = ({ menudata }: { menudata: MenuData[] }) => {
                 asChild
                 className='bg-primary/10 hover:bg-primary/20 text-primary rounded-full text-base'
               >
-                <a href='#contact-us'>Nuestro menú</a>
+                <a href='#menu-section'>Nuestro menú</a>
               </Button>
             </div>
           </div>
