@@ -1,161 +1,208 @@
 export const menuData = {
   entradas: {
     title: 'Entradas',
-    icon: '',
+    icon: '🥗',
     items: [
       {
         id: 1,
-        name: 'Bruschetta Italiana',
-        description: 'Pan tostado con tomates frescos, albahaca y aceite de oliva',
-        price: '$8.99',
-        rating: 4.5,
-        image: 'https://images.unsplash.com/photo-1572695157366-5e58562b6e9a?w=600&q=80',
-        tags: ['Vegetariano', 'Popular']
+        name: 'Pastelitos de Carne',
+        description: 'Deliciosos pastelitos rellenos de carne molida con especias tradicionales, crujientes por fuera y jugosos por dentro',
+        price: 'L 45',
+        rating: 4.6,
+        image: 'https://www.recetashonduras.com/base/stock/Recipe/pastelitos-de-harina-de-maiz/pastelitos-de-harina-de-maiz_web.jpg',
+        tags: ['Tradicional', 'Popular']
       },
       {
         id: 2,
-        name: 'Rollitos de Primavera',
-        description: 'Rellenos de vegetales frescos con salsa agridulce',
-        price: '$7.99',
-        rating: 4.2,
-        image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80',
-        tags: ['Vegano', 'Crujiente']
+        name: 'Yuca con Chicharrón',
+        description: 'Yuca tierna acompañada de chicharrón crujiente, un clásico de la cocina hondureña que no puede faltar',
+        price: 'L 90',
+        rating: 4.8,
+        image: 'https://www.elheraldo.hn/binrepository/1200x900/0c0/0d0/none/45933/THVM/foto-andro-rodriguez-4_7432768_20240507135934.png',
+        tags: ['Tradicional', 'Favorito']
       },
       {
         id: 3,
-        name: 'Nachos con Queso',
-        description: 'Totopos crujientes con queso derretido, guacamole y jalapeños',
-        price: '$9.99',
+        name: 'Empanadas de Plátano Maduro',
+        description: 'Empanadas suaves rellenas de plátano maduro, quesillo y especias, servidas calientes',
+        price: 'L 35',
+        rating: 4.5,
+        image: 'https://www.honduras.com/wp-content/uploads/2020/08/radio-guama-empandas-de-platano-maduro.jpg',
+        tags: ['Clásica', 'Criolla']
+      },
+      {
+        id: 4,
+        name: 'Enchiladas Hondureñas',
+        description: 'Tortillas enrolladas con pollo y queso, bañadas en salsa de tomate y aderezadas con cebolla y repollo',
+        price: 'L 50',
         rating: 4.7,
-        image: 'https://images.unsplash.com/photo-1513456852971-30c0b8198d4d?w=600&q=80',
-        tags: ['Compartir', 'Picante']
+        image: 'https://www.buenprovecho.hn/wp-content/uploads/2019/07/4.jpg',
+        tags: ['Picante', 'Recomendado']
       }
     ]
   },
 
   principales: {
-    title: 'Platos Principales',
-    icon: '',
+    title: 'Platos Fuertes',
+    icon: '🍽️',
     items: [
       {
-        id: 4,
-        name: 'Salmón a la Parrilla',
-        description: 'Salmón fresco con hierbas, acompañado de puré de papas y vegetales',
-        price: '$22.99',
-        rating: 4.8,
-        image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80',
-        tags: ['Saludable', 'Recomendado']
-      },
-      {
         id: 5,
-        name: 'Ribeye a la Piedra',
-        description: 'Jugoso corte de carne con salsa chimichurri, papas rústicas',
-        price: '$28.99',
-        rating: 4.9,
-        image: 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=600&q=80',
-        tags: ['Especialidad', 'Premium']
+        name: 'Pollo con Tajadas',
+        description: 'Pollo tierno a la parrilla acompañado de tajadas de plátano frito y ensalada fresca',
+        price: 'L 120',
+        rating: 4.8,
+        image: 'https://www.laprensa.hn/binrepository/1200x800/0c0/0d0/none/11004/LRNW/pollo-con-tajadas_3496800_20230119065100.jpg',
+        tags: ['Especialidad', 'Recomendado']
       },
       {
         id: 6,
-        name: 'Pasta Alfredo con Pollo',
-        description: 'Fettuccine en cremosa salsa Alfredo con pechuga de pollo',
-        price: '$16.99',
-        rating: 4.4,
-        image: 'https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?w=600&q=80',
-        tags: ['Familiar', 'Popular']
-      }
-    ]
-  },
-
-  ensaladas: {
-    title: 'Ensaladas',
-    icon: '',
-    items: [
+        name: 'Baleadas Sencilla',
+        description: 'Tortilla rellena de frijoles refritos, quesillo y mantequilla. Simplemente irresistible',
+        price: 'L 40',
+        rating: 4.9,
+        image: 'https://d9zuehkdkxba0.cloudfront.net/wp-content/uploads/2021/06/baleadas-origen-6.jpg',
+        tags: ['Tradicional', 'Favorito']
+      },
       {
         id: 7,
-        name: 'Ensalada César',
-        description: 'Lechuga romana, crutones, queso parmesano y aderezo César',
-        price: '$10.99',
-        rating: 4.3,
-        image: 'https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=600&q=80',
-        tags: ['Clásica', 'Ligera']
+        name: 'Baleadas Especial',
+        description: 'Tortilla rellena de frijoles, quesillo, huevo, pollo y aguacate. La versión premium de nuestro clásico',
+        price: 'L 70',
+        rating: 4.9,
+        image: 'https://buenprovecho.hn/wp-content/uploads/2022/06/baleadas-kennedy.png',
+        tags: ['Premium', 'Completa']
       },
       {
         id: 8,
-        name: 'Ensalada de la Casa',
-        description: 'Mix de lechugas, tomate cherry, pepino, zanahoria y vinagreta balsámica',
-        price: '$8.99',
-        rating: 4.1,
-        image: 'https://images.unsplash.com/photo-1540420773420-3366772f4d99?w=600&q=80',
-        tags: ['Vegana', 'Fresca']
+        name: 'Carne Asada con Chimol',
+        description: 'Deliciosa carne asada acompañada de chimol (salsa de tomate, cebolla y cilantro) y tortillas recién hechas',
+        price: 'L 150',
+        rating: 4.9,
+        image: 'https://buenprovecho.hn/wp-content/uploads/2020/09/Carne-asada-principal.png',
+        tags: ['Especialidad', 'Premium']
+      },
+      {
+        id: 9,
+        name: 'Sopa de Caracol',
+        description: 'Exquisita sopa con caracol fresco, caldo de mariscos, plátano y especias. Un manjar caribeño auténtico',
+        price: 'L 180',
+        rating: 4.9,
+        image: 'https://www.laprensa.hn/binrepository/1200x900/0c0/0d0/none/11004/TLPM/sopa-de-caracol-plato_10443598_20250410131631.jpg',
+        tags: ['Mariscos', 'Gourmet']
+      },
+      {
+        id: 10,
+        name: 'Nacatamales Hondureños',
+        description: 'Deliciosos nacatamales envueltos en hoja de plátano, rellenos de carne, salsa de tomate, aceitunas y especias. Un clásico favorito',
+        price: 'L 90',
+        rating: 4.8,
+        image: 'https://www.recetashonduras.com/base/stock/Recipe/nacatamales-hondurenos/nacatamales-hondurenos_web.jpg',
+        tags: ['Tradicional', 'Especial']
+      },
+      {
+        id: 11,
+        name: 'Montuca con Carne Molida y Frijoles',
+        description: 'Tortilla gruesa rellena de carne molida sazonada y frijoles refritos. Servida caliente y sabrosa',
+        price: 'L 80',
+        rating: 4.7,
+        image: 'https://www.honduras.com/wp-content/uploads/2020/08/montucas-recetas-de-tamales.jpg',
+        tags: ['Tradicional', 'Casero']
+      },
+      {
+        id: 12,
+        name: 'Sopa de Res',
+        description: 'Caldo reconfortante con carne de res tierna, yuca, papa, plátano y verduras. Perfecta para cualquier ocasión',
+        price: 'L 160',
+        rating: 4.8,
+        image: 'https://rumbameats.com/wp-content/uploads/2022/08/sopa-de-res_rocio.jpg',
+        tags: ['Reconfortante', 'Completa']
       }
     ]
   },
 
   postres: {
     title: 'Postres',
-    icon: '',
+    icon: '🍰',
     items: [
       {
-        id: 9,
-        name: 'Tres Leches',
-        description: 'Bizcocho humedecido en tres leches con crema batida',
-        price: '$6.99',
-        rating: 4.9,
-        image: 'https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=600&q=80',
-        tags: ['Tradicional', 'Favorito']
-      },
-      {
-        id: 10,
-        name: 'Cheesecake de Frutos Rojos',
-        description: 'Tarta de queso con salsa de frutos rojos naturales',
-        price: '$7.99',
+        id: 13,
+        name: 'Arroz con Leche',
+        description: 'Arroz cremoso cocido en leche fresca con canela, clavo de olor y pasas. Un postre reconfortante',
+        price: 'L 35',
         rating: 4.7,
-        image: 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600&q=80',
-        tags: ['Gourmet', 'Esponjoso']
+        image: 'https://www.bekiacocina.com/images/cocina/0000/96-h.jpg',
+        tags: ['Tradicional', 'Confortante']
       },
       {
-        id: 11,
-        name: 'Brownie con Helado',
-        description: 'Brownie de chocolate caliente con bola de helado de vainilla',
-        price: '$6.99',
+        id: 14,
+        name: 'Tres Leches',
+        description: 'Bizcocho esponjoso bañado en una mezcla de tres leches con cobertura de crema batida',
+        price: 'L 50',
+        rating: 4.9,
+        image: 'https://walmarthn.vtexassets.com/arquivos/ids/296673/Tres-Leches-Porcion-Unidades-1-5818.jpg?v=638213278191530000',
+        tags: ['Favorito', 'Clásico']
+      },
+      {
+        id: 15,
+        name: 'Torrejas en Miel',
+        description: 'Rebanadas de pan francés sumergidas en mezcla de huevo y leche, fritas y bañadas en almíbar. Irresistibles',
+        price: 'L 45',
         rating: 4.8,
-        image: 'https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=600&q=80',
-        tags: ['Chocolate', 'Irresistible']
+        image: 'https://buenprovecho.hn/wp-content/uploads/2019/04/Torrejs-en-miel.jpg',
+        tags: ['Tradicional', 'Dulce']
+      },
+      {
+        id: 16,
+        name: 'Dulce de Papaya en Miel',
+        description: 'Papaya en su punto de maduración envuelta en almíbar casero. Un postre tropical y natural',
+        price: 'L 30',
+        rating: 4.6,
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvLgf2TvM1mz8nBDAK74R_bZ5o8xlsrHqVrQ&s',
+        tags: ['Natural', 'Tropical']
       }
     ]
   },
 
   bebidas: {
     title: 'Bebidas',
-    icon: '',
+    icon: '🥤',
     items: [
       {
-        id: 12,
-        name: 'Limonada Natural',
-        description: 'Limonada fresca con hierbabuena',
-        price: '$3.99',
-        rating: 4.4,
-        image: 'https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=600&q=80',
-        tags: ['Refrescante', 'Natural']
+        id: 17,
+        name: 'Horchata',
+        description: 'Bebida fresca y cremosa hecha con arroz, leche y canela. Perfecta para refrescarse',
+        price: 'L 25',
+        rating: 4.7,
+        image: 'https://rapirecetas.com/assets/images/2025/09/horchata-salvadorena_800x534.webp',
+        tags: ['Refrescante', 'Tradicional']
       },
       {
-        id: 13,
-        name: 'Jugo de Naranja Natural',
-        description: 'Jugo recién exprimido',
-        price: '$3.99',
-        rating: 4.3,
-        image: 'https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600&q=80',
-        tags: ['Vitamina C', 'Fresco']
-      },
-      {
-        id: 14,
-        name: 'Vino Tinto de la Casa',
-        description: 'Copa de vino tinto Malbec',
-        price: '$7.99',
+        id: 18,
+        name: 'Atol de Elote',
+        description: 'Bebida caliente y nutritiva a base de elote molido, leche y especias. Ideal para desayuno',
+        price: 'L 30',
         rating: 4.6,
-        image: 'https://images.unsplash.com/photo-1510812431401-41d6bd2528f3?w=600&q=80',
-        tags: ['Maridaje', 'Elegante']
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgNwBTDV1xzg3-XYbkSLqvshAgiEozBMYkNA&s',
+        tags: ['Nutritiva', 'Desayuno']
+      },
+      {
+        id: 19,
+        name: 'Fresco de Tamarindo',
+        description: 'Bebida refrescante y ácida hecha con tamarindo natural. Perfecta para días calurosos',
+        price: 'L 25',
+        rating: 4.5,
+        image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGeagxSp35_95-wAaY6XXPS2b5rZdQyTHJkw&s',
+        tags: ['Natural', 'Refrescante']
+      },
+      {
+        id: 20,
+        name: 'Agua de Jamaica',
+        description: 'Bebida tropical a base de flor de jamaica, ligeramente ácida y muy refrescante',
+        price: 'L 25',
+        rating: 4.4,
+        image: 'https://www.infobae.com/resizer/v2/IDNEPYYXRJBFHBLLZZ5BO5OJDY.jpg?auth=dad66630ffc1b14e481b147e19b61f8c5600fa5bc65202fd671c31ab759f8981&smart=true&width=350&height=196&quality=85',
+        tags: ['Tropical', 'Fresco']
       }
     ]
   }
