@@ -1,8 +1,5 @@
 import type { ComponentType } from 'react'
 
-import { ArrowRightIcon } from 'lucide-react'
-
-import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 
 type Stat = {
@@ -25,21 +22,18 @@ const AboutUs = ({ stats }: { stats: Stat[] }) => {
           </Badge>
           <h2 className='text-2xl font-semibold tracking-tight md:text-3xl lg:text-4xl'>Nuestra historia y logros</h2>
           <p className='text-muted-foreground text-xl'>
-
             En Sabores del Valle, cada plato cuenta una historia. Con años de dedicacion y una pasión por buena comida hemos transformado
             el arte de cocinar en una experiencia inolvidable.
-
           </p>
-          <Button
-            size='lg'
-            asChild
-            className='group relative w-fit overflow-hidden rounded-full text-base before:absolute before:inset-0 before:rounded-[inherit] before:bg-[linear-gradient(45deg,transparent_25%,rgba(255,255,255,0.5)_50%,transparent_75%,transparent_100%)] before:bg-[length:250%_250%,100%_100%] before:bg-[position:200%_0,0_0] before:bg-no-repeat before:transition-[background-position_0s_ease] before:duration-1000 hover:before:bg-[position:-100%_0,0_0] has-[>svg]:px-6 dark:before:bg-[linear-gradient(45deg,transparent_25%,rgba(0,0,0,0.2)_50%,transparent_75%,transparent_100%)]'
-          >
-            <a href='#'>
-              Mas de nosotros
-              <ArrowRightIcon className='transition-transform duration-200 group-hover:translate-x-0.5' />
-            </a>
-          </Button>
+
+          <div className='mt-8 max-w-2xl space-y-4 text-left'>
+            <p className='leading-relaxed text-lg text-muted-foreground'>
+              Todo comenzó con el sueño de llevar el auténtico sabor de Honduras a cada mesa. En una pequeña cocina familiar, entre recetas heredadas de generaciones y el aroma del maíz, nacieron los primeros platillos que hoy nos representan. Con dedicación, cariño y orgullo por nuestras raíces, fuimos creciendo hasta convertirnos en un espacio donde cada persona puede sentirse como en casa.
+            </p>
+            <p className='leading-relaxed text-lg text-muted-foreground'>
+              Hoy, seguimos cocinando con el mismo corazón de siempre, sirviendo comida hondureña hecha con tradición, sabor y amor en cada plato.
+            </p>
+          </div>
         </div>
 
         {/* Video player and stats */}
