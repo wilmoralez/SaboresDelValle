@@ -10,10 +10,6 @@ export const navigationData: NavigationSection[] = [
     href: '#testimonials'
   },
   {
-    title: 'Contactanos',
-    href: '#contact-us'
-  },
-  {
     title: 'Ofertas',
     href: '#offers'
   },
