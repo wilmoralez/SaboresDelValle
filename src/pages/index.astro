@@ -1,5 +1,6 @@
 ---
 import Layout from '@/layouts/Layout.astro'
+import BannerRestaurant from '@/components/blocks/banner-restaurant/banner-restaurant'
 import HeroSectionPage from '@/components/blocks/hero-section/hero-section'
 import PopularDishes from '@/components/blocks/popular-dishes/popular-dishes'
 import AboutUs from '@/components/blocks/about-us-section/about-us-page'
@@ -49,6 +50,7 @@ const schema = {
 ---
 
 <Layout title={pageTitle} description={pageDescription} keywords={pageKeywords} schema={schema}>
+  <BannerRestaurant client:load />
   <HeroSectionPage menudata={menudata} client:load />
   <PopularDishes popularDishes={popularDishes} client:load />
   <AboutUs stats={stats} />
