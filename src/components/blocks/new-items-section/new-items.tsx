@@ -18,13 +18,14 @@ const NewItems = ({ newItems }: { newItems: NewItem }) => {
       <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'>
         {/* Header */}
         <div className='mx-auto mb-12 flex max-w-2xl flex-col items-center justify-center space-y-4 text-center sm:mb-16 lg:mb-24'>
-          <Badge variant='outline' className='text-sm font-normal'>
+          <Badge
+            variant='outline'
+            className='border-red-600 px-4 py-1.5 text-lg font-semibold text-red-600 dark:border-red-500 dark:text-red-400'
+          >
             Novedades culinarias
           </Badge>
           <h2 className='text-2xl font-semibold md:text-3xl lg:text-4xl'>Lo nuevo del menú</h2>
-          <p className='text-muted-foreground text-xl'>
-            Explora nuestras adiciones al menú más recientes.
-          </p>
+          <p className='text-muted-foreground text-xl'>Explora nuestras adiciones al menú más recientes.</p>
         </div>
 
         <div className='grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3'>

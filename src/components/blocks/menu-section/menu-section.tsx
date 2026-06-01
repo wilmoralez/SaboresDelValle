@@ -38,7 +38,7 @@ const StarRating = ({ rating }: { rating: number }) => {
           xmlns='http://www.w3.org/2000/svg'
           viewBox='0 0 24 24'
           fill='currentColor'
-          className='w-4 h-4 text-yellow-500'
+          className='h-4 w-4 text-yellow-500'
         >
           <path
             fillRule='evenodd'
@@ -52,7 +52,7 @@ const StarRating = ({ rating }: { rating: number }) => {
           xmlns='http://www.w3.org/2000/svg'
           viewBox='0 0 24 24'
           fill='currentColor'
-          className='w-4 h-4 text-yellow-500'
+          className='h-4 w-4 text-yellow-500'
         >
           <defs>
             <linearGradient id='halfGradient'>
@@ -76,7 +76,7 @@ const StarRating = ({ rating }: { rating: number }) => {
           fill='none'
           stroke='currentColor'
           strokeWidth='1.5'
-          className='w-4 h-4 text-muted-foreground'
+          className='text-muted-foreground h-4 w-4'
         >
           <path
             strokeLinecap='round'
@@ -85,7 +85,7 @@ const StarRating = ({ rating }: { rating: number }) => {
           />
         </svg>
       ))}
-      <span className='text-xs text-muted-foreground ml-1'>({rating})</span>
+      <span className='text-muted-foreground ml-1 text-xs'>({rating})</span>
     </div>
   )
 }
@@ -134,7 +134,10 @@ const MenuSection = ({ menuData }: MenuSectionProps) => {
       <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'>
         {/* Encabezado - IGUAL QUE POPULAR DISHES */}
         <div className='mx-auto mb-12 flex max-w-2xl flex-col items-center justify-center space-y-4 text-center sm:mb-16 lg:mb-24'>
-          <Badge variant='outline' className='text-sm font-normal'>
+          <Badge
+            variant='outline'
+            className='border-red-600 px-4 py-1.5 text-lg font-semibold text-red-600 dark:border-red-500 dark:text-red-400'
+          >
             Nuestro Menú
           </Badge>
           <h2 className='text-2xl font-semibold md:text-3xl lg:text-4xl'>Descubre nuestros platos</h2>
@@ -144,13 +147,13 @@ const MenuSection = ({ menuData }: MenuSectionProps) => {
         </div>
 
         {/* Barra de navegación STICKY */}
-        <div className='sticky top-20 z-10 bg-background/95 backdrop-blur-sm rounded-lg shadow-sm mb-8 py-3 px-4 border'>
+        <div className='bg-background/95 sticky top-20 z-10 mb-8 rounded-lg border px-4 py-3 shadow-sm backdrop-blur-sm'>
           <div className='flex flex-wrap justify-center gap-2'>
             {categories.map(([key, category]) => (
               <button
                 key={key}
                 onClick={() => scrollToCategory(key)}
-                className={`px-4 py-2 rounded-full transition-all duration-200 text-sm font-medium ${
+                className={`rounded-full px-4 py-2 text-sm font-medium transition-all duration-200 ${
                   activeCategory === key
                     ? 'bg-primary text-primary-foreground shadow-md'
                     : 'hover:bg-muted text-muted-foreground hover:text-foreground'
@@ -165,7 +168,7 @@ const MenuSection = ({ menuData }: MenuSectionProps) => {
         {/* Renderizado de categorías */}
         {categories.map(([key, category]) => (
           <div id={key} key={key} className='mb-16 scroll-mt-24'>
-            <div className='flex items-center gap-3 mb-6'>
+            <div className='mb-6 flex items-center gap-3'>
               <h3 className='text-2xl font-semibold md:text-3xl'>
                 {category.icon} {category.title}
               </h3>
@@ -173,14 +176,14 @@ const MenuSection = ({ menuData }: MenuSectionProps) => {
             </div>
             <Separator className='mb-6' />
 
-           <div className='grid gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
-              {category.items.map((item) => (
+            <div className='grid gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
+              {category.items.map(item => (
                 <Card
                   key={item.id}
-                  className='overflow-hidden rounded-none shadow-none hover:border-primary transition-colors duration-300 flex flex-col'
+                  className='hover:border-primary flex flex-col overflow-hidden rounded-none shadow-none transition-colors duration-300'
                 >
                   {/* Contenedor de imagen con tamaño fijo */}
-                  <div className='relative bg-muted h-48 w-full overflow-hidden'>
+                  <div className='bg-muted relative h-48 w-full overflow-hidden'>
                     <img
                       src={item.image}
                       alt={item.name}
@@ -193,16 +196,16 @@ const MenuSection = ({ menuData }: MenuSectionProps) => {
                   </div>
 
                   {/* Contenido de la tarjeta */}
-                  <div className='flex flex-col flex-grow space-y-3 px-6 py-5'>
-                    <div className='flex justify-between items-start'>
+                  <div className='flex flex-grow flex-col space-y-3 px-6 py-5'>
+                    <div className='flex items-start justify-between'>
                       <CardTitle className='text-lg'>{item.name}</CardTitle>
-                      <span className='font-bold text-lg'>{item.price}</span>
+                      <span className='text-lg font-bold'>{item.price}</span>
                     </div>
                     <StarRating rating={item.rating} />
                     <Separator />
                     <div className='text-muted-foreground flex-grow'>
                       <p className='text-sm'>{item.description}</p>
-                      <div className='flex gap-2 mt-3 flex-wrap'>
+                      <div className='mt-3 flex flex-wrap gap-2'>
                         {item.tags.slice(1).map((tag, idx) => (
                           <Badge key={idx} variant='secondary' className='text-xs'>
                             {tag}
@@ -216,13 +219,6 @@ const MenuSection = ({ menuData }: MenuSectionProps) => {
             </div>
           </div>
         ))}
-
-        {/* Botón de reserva */}
-        <div className='text-center mt-12'>
-          <Button variant='default' size='lg'>
-            Reserva tu mesa
-          </Button>
-        </div>
       </div>
     </section>
   )

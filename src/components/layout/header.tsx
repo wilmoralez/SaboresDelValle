@@ -99,7 +99,7 @@ const Header = ({ navigationData, className }: HeaderProps) => {
         {/* Logo */}
         <a href='/#home' className='flex items-center gap-3'>
           <BistroLogo />
-          <span className='text-primary text-[20px] font-semibold'>Sabores del Valle</span>
+          <span className='text-primary text-2xl font-bold'>Sabores del Valle</span>
         </a>
 
         {/* Navigation */}

@@ -30,7 +30,10 @@ const TestimonialsComponent = ({ testimonials }: TestimonialsComponentProps) => 
       >
         {/* Left Content */}
         <div className='space-y-4 sm:w-1/2 lg:w-1/3'>
-          <Badge variant='outline' className='text-sm font-normal'>
+          <Badge
+            variant='outline'
+            className='border-red-600 px-4 py-1.5 text-lg font-semibold text-red-600 dark:border-red-500 dark:text-red-400'
+          >
             Testimonios
           </Badge>
 

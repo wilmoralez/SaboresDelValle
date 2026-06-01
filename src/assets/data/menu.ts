@@ -6,24 +6,28 @@ export const menuData = {
       {
         id: 1,
         name: 'Pastelitos de Carne',
-        description: 'Deliciosos pastelitos rellenos de carne molida con especias tradicionales, crujientes por fuera y jugosos por dentro',
+        description:
+          'Deliciosos pastelitos rellenos de carne molida con especias tradicionales, crujientes por fuera y jugosos por dentro',
         price: 'L 45',
         rating: 4.6,
-        image: 'https://www.recetashonduras.com/base/stock/Recipe/pastelitos-de-harina-de-maiz/pastelitos-de-harina-de-maiz_web.jpg',
+        image:
+          'https://www.recetashonduras.com/base/stock/Recipe/pastelitos-de-harina-de-maiz/pastelitos-de-harina-de-maiz_web.jpg',
         tags: ['Tradicional', 'Popular']
       },
       {
         id: 2,
         name: 'Yuca con Chicharrón',
-        description: 'Yuca tierna acompañada de chicharrón crujiente, un clásico de la cocina hondureña que no puede faltar',
+        description:
+          'Yuca tierna acompañada de chicharrón crujiente, un clásico de la cocina hondureña que no puede faltar',
         price: 'L 90',
         rating: 4.8,
-        image: 'https://www.elheraldo.hn/binrepository/1200x900/0c0/0d0/none/45933/THVM/foto-andro-rodriguez-4_7432768_20240507135934.png',
+        image:
+          'https://www.elheraldo.hn/binrepository/1200x900/0c0/0d0/none/45933/THVM/foto-andro-rodriguez-4_7432768_20240507135934.png',
         tags: ['Tradicional', 'Favorito']
       },
       {
         id: 3,
-        name: 'Empanadas de Plátano Maduro',
+        name: 'Empanadas de Plátano',
         description: 'Empanadas suaves rellenas de plátano maduro, quesillo y especias, servidas calientes',
         price: 'L 35',
         rating: 4.5,
@@ -33,7 +37,8 @@ export const menuData = {
       {
         id: 4,
         name: 'Enchiladas Hondureñas',
-        description: 'Tortillas enrolladas con pollo y queso, bañadas en salsa de tomate y aderezadas con cebolla y repollo',
+        description:
+          'Tortillas enrolladas con pollo y queso, bañadas en salsa de tomate y aderezadas con cebolla y repollo',
         price: 'L 50',
         rating: 4.7,
         image: 'https://www.buenprovecho.hn/wp-content/uploads/2019/07/4.jpg',
@@ -52,7 +57,8 @@ export const menuData = {
         description: 'Pollo tierno a la parrilla acompañado de tajadas de plátano frito y ensalada fresca',
         price: 'L 120',
         rating: 4.8,
-        image: 'https://www.laprensa.hn/binrepository/1200x800/0c0/0d0/none/11004/LRNW/pollo-con-tajadas_3496800_20230119065100.jpg',
+        image:
+          'https://www.laprensa.hn/binrepository/1200x800/0c0/0d0/none/11004/LRNW/pollo-con-tajadas_3496800_20230119065100.jpg',
         tags: ['Especialidad', 'Recomendado']
       },
       {
@@ -67,7 +73,8 @@ export const menuData = {
       {
         id: 7,
         name: 'Baleadas Especial',
-        description: 'Tortilla rellena de frijoles, quesillo, huevo, pollo y aguacate. La versión premium de nuestro clásico',
+        description:
+          'Tortilla rellena de frijoles, quesillo, huevo, pollo y aguacate. La versión premium de nuestro clásico',
         price: 'L 70',
         rating: 4.9,
         image: 'https://buenprovecho.hn/wp-content/uploads/2022/06/baleadas-kennedy.png',
@@ -75,8 +82,9 @@ export const menuData = {
       },
       {
         id: 8,
-        name: 'Carne Asada con Chimol',
-        description: 'Deliciosa carne asada acompañada de chimol (salsa de tomate, cebolla y cilantro) y tortillas recién hechas',
+        name: 'Carne Asada',
+        description:
+          'Deliciosa carne asada acompañada de chimol (salsa de tomate, cebolla y cilantro) y tortillas recién hechas',
         price: 'L 150',
         rating: 4.9,
         image: 'https://buenprovecho.hn/wp-content/uploads/2020/09/Carne-asada-principal.png',
@@ -85,24 +93,28 @@ export const menuData = {
       {
         id: 9,
         name: 'Sopa de Caracol',
-        description: 'Exquisita sopa con caracol fresco, caldo de mariscos, plátano y especias. Un manjar caribeño auténtico',
+        description:
+          'Exquisita sopa con caracol fresco, caldo de mariscos, plátano y especias. Un manjar caribeño auténtico',
         price: 'L 180',
         rating: 4.9,
-        image: 'https://www.laprensa.hn/binrepository/1200x900/0c0/0d0/none/11004/TLPM/sopa-de-caracol-plato_10443598_20250410131631.jpg',
+        image:
+          'https://www.laprensa.hn/binrepository/1200x900/0c0/0d0/none/11004/TLPM/sopa-de-caracol-plato_10443598_20250410131631.jpg',
         tags: ['Mariscos', 'Gourmet']
       },
       {
         id: 10,
-        name: 'Nacatamales Hondureños',
-        description: 'Deliciosos nacatamales envueltos en hoja de plátano, rellenos de carne, salsa de tomate, aceitunas y especias. Un clásico favorito',
+        name: 'Nacatamales',
+        description:
+          'Deliciosos nacatamales envueltos en hoja de plátano, rellenos de carne, salsa de tomate, aceitunas y especias. Un clásico favorito',
         price: 'L 90',
         rating: 4.8,
-        image: 'https://www.recetashonduras.com/base/stock/Recipe/nacatamales-hondurenos/nacatamales-hondurenos_web.jpg',
+        image:
+          'https://www.recetashonduras.com/base/stock/Recipe/nacatamales-hondurenos/nacatamales-hondurenos_web.jpg',
         tags: ['Tradicional', 'Especial']
       },
       {
         id: 11,
-        name: 'Montuca con Carne Molida y Frijoles',
+        name: 'Montuca',
         description: 'Tortilla gruesa rellena de carne molida sazonada y frijoles refritos. Servida caliente y sabrosa',
         price: 'L 80',
         rating: 4.7,
@@ -112,7 +124,8 @@ export const menuData = {
       {
         id: 12,
         name: 'Sopa de Res',
-        description: 'Caldo reconfortante con carne de res tierna, yuca, papa, plátano y verduras. Perfecta para cualquier ocasión',
+        description:
+          'Caldo reconfortante con carne de res tierna, yuca, papa, plátano y verduras. Perfecta para cualquier ocasión',
         price: 'L 160',
         rating: 4.8,
         image: 'https://rumbameats.com/wp-content/uploads/2022/08/sopa-de-res_rocio.jpg',
@@ -140,13 +153,15 @@ export const menuData = {
         description: 'Bizcocho esponjoso bañado en una mezcla de tres leches con cobertura de crema batida',
         price: 'L 50',
         rating: 4.9,
-        image: 'https://walmarthn.vtexassets.com/arquivos/ids/296673/Tres-Leches-Porcion-Unidades-1-5818.jpg?v=638213278191530000',
+        image:
+          'https://walmarthn.vtexassets.com/arquivos/ids/296673/Tres-Leches-Porcion-Unidades-1-5818.jpg?v=638213278191530000',
         tags: ['Favorito', 'Clásico']
       },
       {
         id: 15,
         name: 'Torrejas en Miel',
-        description: 'Rebanadas de pan francés sumergidas en mezcla de huevo y leche, fritas y bañadas en almíbar. Irresistibles',
+        description:
+          'Rebanadas de pan francés sumergidas en mezcla de huevo y leche, fritas y bañadas en almíbar. Irresistibles',
         price: 'L 45',
         rating: 4.8,
         image: 'https://buenprovecho.hn/wp-content/uploads/2019/04/Torrejs-en-miel.jpg',
@@ -154,7 +169,7 @@ export const menuData = {
       },
       {
         id: 16,
-        name: 'Dulce de Papaya en Miel',
+        name: 'Papaya en Miel',
         description: 'Papaya en su punto de maduración envuelta en almíbar casero. Un postre tropical y natural',
         price: 'L 30',
         rating: 4.6,
@@ -201,7 +216,8 @@ export const menuData = {
         description: 'Bebida tropical a base de flor de jamaica, ligeramente ácida y muy refrescante',
         price: 'L 25',
         rating: 4.4,
-        image: 'https://www.infobae.com/resizer/v2/IDNEPYYXRJBFHBLLZZ5BO5OJDY.jpg?auth=dad66630ffc1b14e481b147e19b61f8c5600fa5bc65202fd671c31ab759f8981&smart=true&width=350&height=196&quality=85',
+        image:
+          'https://www.infobae.com/resizer/v2/IDNEPYYXRJBFHBLLZZ5BO5OJDY.jpg?auth=dad66630ffc1b14e481b147e19b61f8c5600fa5bc65202fd671c31ab759f8981&smart=true&width=350&height=196&quality=85',
         tags: ['Tropical', 'Fresco']
       }
     ]

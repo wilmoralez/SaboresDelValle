@@ -1,26 +1,24 @@
 export const newItems = [
   {
-    img: '/images/new-items/new-items-01.webp',
-    alt: 'Salmón a la parrilla con limón y hierbas',
-    title: 'Salmón a la parrilla con limón y hierbas',
+    img: 'https://www.recetashonduras.com/base/stock/Recipe/pastelitos-de-harina-de-maiz/pastelitos-de-harina-de-maiz_web.jpg',
+    alt: 'Pastelitos de Carne',
+    title: 'Pastelitos de Carne',
     description:
-      'Disfruta del equilibrio perfecto entre el limón cítrico y las hierbas aromáticas, acompañado de una fresca ensalada de jardín.',
-    blogLink: '#'
+      'Deliciosos pastelitos rellenos de carne molida con especias tradicionales, crujientes por fuera y jugosos por dentro',
+    blogLink: '#menu-section'
   },
   {
-    img: '/images/new-items/new-items-02.webp',
-    alt: 'Pollo picante con mango',
-    title: 'Pollo picante con mango',
-    description:
-      'Una fusión dulce y picante de tierna pechuga de pollo combinada con mango maduro y un toque delicioso de chile.',
-    blogLink: '#'
+    img: 'https://www.elheraldo.hn/binrepository/1200x900/0c0/0d0/none/45933/THVM/foto-andro-rodriguez-4_7432768_20240507135934.png',
+    alt: 'Yuca con Chicharrón',
+    title: 'Yuca con Chicharrón',
+    description: 'Yuca frita crujiente acompañada de chicharrón sazonado con especias tradicionales.',
+    blogLink: '#menu-section'
   },
   {
-    img: '/images/new-items/new-items-03.webp',
-    alt: 'Salteado de tempeh vegetariano',
-    title: 'Salteado de tempeh vegetariano',
-    description:
-      'Un plato saludable, contundente y nutritivo con tempeh, vegetales frescos de temporada y una salsa ligera y sabrosa.',
-    blogLink: '#'
+    img: 'https://www.honduras.com/wp-content/uploads/2020/08/radio-guama-empandas-de-platano-maduro.jpg',
+    alt: 'Empanadas de Plátano Maduro',
+    title: 'Empanadas de Plátano Maduro',
+    description: 'Empanadas fritas con plátano maduro relleno de carne molida y especias tradicionales.',
+    blogLink: '#menu-section'
   }
 ]

@@ -68,7 +68,10 @@ const ContactSection = () => {
     <section id='contact' className='py-8 sm:py-16 lg:py-24'>
       <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'>
         <div className='mx-auto mb-12 flex max-w-2xl flex-col items-center justify-center space-y-4 text-center sm:mb-16 lg:mb-24'>
-          <Badge variant='outline' className='text-sm font-normal'>
+          <Badge
+            variant='outline'
+            className='border-red-600 px-4 py-1.5 text-lg font-semibold text-red-600 dark:border-red-500 dark:text-red-400'
+          >
             Contacto
           </Badge>
           <h2 className='text-2xl font-semibold md:text-3xl lg:text-4xl'>Contáctanos</h2>
@@ -79,13 +82,13 @@ const ContactSection = () => {
 
         <div className='grid gap-8 lg:grid-cols-2'>
           {/* Formulario de contacto */}
-          <Card className='overflow-hidden rounded-none shadow-none hover:border-primary transition-colors duration-300'>
+          <Card className='hover:border-primary overflow-hidden rounded-none shadow-none transition-colors duration-300'>
             <div className='space-y-6 p-6'>
               <h3 className='text-xl font-semibold'>Envíanos un mensaje</h3>
               <Separator />
               <form onSubmit={handleSubmit} className='space-y-4'>
                 <div>
-                  <label htmlFor='name' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='name' className='mb-1 block text-sm font-medium'>
                     Nombre *
                   </label>
                   <Input
@@ -95,11 +98,11 @@ const ContactSection = () => {
                     placeholder='Juan Pérez'
                     className={errors.name ? 'border-red-500' : ''}
                   />
-                  {errors.name && <p className='text-red-500 text-xs mt-1'>{errors.name}</p>}
+                  {errors.name && <p className='mt-1 text-xs text-red-500'>{errors.name}</p>}
                 </div>
 
                 <div>
-                  <label htmlFor='email' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='email' className='mb-1 block text-sm font-medium'>
                     Email *
                   </label>
                   <Input
@@ -110,11 +113,11 @@ const ContactSection = () => {
                     placeholder='juan@ejemplo.com'
                     className={errors.email ? 'border-red-500' : ''}
                   />
-                  {errors.email && <p className='text-red-500 text-xs mt-1'>{errors.email}</p>}
+                  {errors.email && <p className='mt-1 text-xs text-red-500'>{errors.email}</p>}
                 </div>
 
                 <div>
-                  <label htmlFor='subject' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='subject' className='mb-1 block text-sm font-medium'>
                     Asunto
                   </label>
                   <Input
@@ -126,7 +129,7 @@ const ContactSection = () => {
                 </div>
 
                 <div>
-                  <label htmlFor='message' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='message' className='mb-1 block text-sm font-medium'>
                     Mensaje *
                   </label>
                   <textarea
@@ -134,10 +137,10 @@ const ContactSection = () => {
                     value={formData.message}
                     onChange={handleChange}
                     rows={4}
-                    className='w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
+                    className='border-input bg-background ring-offset-background focus-visible:ring-ring w-full rounded-md border px-3 py-2 text-sm focus-visible:ring-2 focus-visible:outline-none'
                     placeholder='Escribe tu mensaje aquí...'
                   />
-                  {errors.message && <p className='text-red-500 text-xs mt-1'>{errors.message}</p>}
+                  {errors.message && <p className='mt-1 text-xs text-red-500'>{errors.message}</p>}
                 </div>
 
                 <Button type='submit' variant='default' className='w-full'>
@@ -149,17 +152,17 @@ const ContactSection = () => {
 
           {/* Información de contacto */}
           <div className='space-y-6'>
-            <Card className='overflow-hidden rounded-none shadow-none hover:border-primary transition-colors duration-300'>
+            <Card className='hover:border-primary overflow-hidden rounded-none shadow-none transition-colors duration-300'>
               <div className='space-y-4 p-6'>
                 <h3 className='text-xl font-semibold'>Información de contacto</h3>
                 <Separator />
                 <div className='space-y-4'>
                   {contactInfo.map((info, idx) => (
-                    <div key={idx} className='flex gap-3 items-start'>
+                    <div key={idx} className='flex items-start gap-3'>
                       <span className='text-2xl'>{info.icon}</span>
                       <div>
                         <p className='font-medium'>{info.title}</p>
-                        <p className='text-sm text-muted-foreground'>{info.detail}</p>
+                        <p className='text-muted-foreground text-sm'>{info.detail}</p>
                       </div>
                     </div>
                   ))}
@@ -167,7 +170,7 @@ const ContactSection = () => {
               </div>
             </Card>
 
-            <Card className='overflow-hidden rounded-none shadow-none hover:border-primary transition-colors duration-300'>
+            <Card className='hover:border-primary overflow-hidden rounded-none shadow-none transition-colors duration-300'>
               <div className='space-y-4 p-6'>
                 <h3 className='text-xl font-semibold'>Síguenos en redes</h3>
                 <Separator />
@@ -176,10 +179,10 @@ const ContactSection = () => {
                     <a
                       key={idx}
                       href={social.url}
-                      className='flex flex-col items-center gap-2 p-3 rounded-lg hover:bg-muted transition-colors'
+                      className='hover:bg-muted flex flex-col items-center gap-2 rounded-lg p-3 transition-colors'
                     >
                       <span className='text-2xl'>{social.icon}</span>
-                      <span className='text-xs text-muted-foreground'>{social.name}</span>
+                      <span className='text-muted-foreground text-xs'>{social.name}</span>
                     </a>
                   ))}
                 </div>
@@ -187,11 +190,11 @@ const ContactSection = () => {
             </Card>
 
             {/* Mapa */}
-            <Card className='overflow-hidden rounded-none shadow-none hover:border-primary transition-colors duration-300'>
+            <Card className='hover:border-primary overflow-hidden rounded-none shadow-none transition-colors duration-300'>
               <div className='space-y-4 p-6'>
                 <h3 className='text-xl font-semibold'>Ubicación</h3>
                 <Separator />
-                <div className='aspect-video w-full bg-muted rounded-lg overflow-hidden'>
+                <div className='bg-muted aspect-video w-full overflow-hidden rounded-lg'>
                   <iframe
                     src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a316bbd9b0b%3A0xb89d1fe6bc499443!2sDowntown%20Conference%20Center!5e0!3m2!1sen!2sus!4v1644262071846!5m2!1sen!2sus'
                     width='100%'

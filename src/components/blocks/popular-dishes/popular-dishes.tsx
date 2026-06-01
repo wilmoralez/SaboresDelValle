@@ -15,12 +15,15 @@ const PopularDishes = ({ popularDishes }: { popularDishes: PopularDish }) => {
     <section id='popular-dishes' className='py-8 sm:py-16 lg:py-24'>
       <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'>
         <div className='mx-auto mb-12 flex max-w-2xl flex-col items-center justify-center space-y-4 text-center sm:mb-16 lg:mb-24'>
-          <Badge variant='outline' className='text-sm font-normal'>
-           Platos populares
+          <Badge
+            variant='outline'
+            className='border-red-600 px-4 py-1.5 text-lg font-semibold text-red-600 dark:border-red-500 dark:text-red-400'
+          >
+            Platos populares
           </Badge>
-          <h2 className='text-2xl font-semibold md:text-3xl lg:text-4xl'>Los platos del momento</h2>
+          <h2 className='text-2xl font-semibold md:text-3xl lg:text-4xl'> Los favoritos de la casa</h2>
           <p className='text-muted-foreground text-xl'>
-          Descubre nuestras creaciones con amor, pasión e ingredientes frescos que estan esperando por tí.
+            Descubre nuestras creaciones con amor, pasión e ingredientes frescos que estan esperando por tí.
           </p>
         </div>
 

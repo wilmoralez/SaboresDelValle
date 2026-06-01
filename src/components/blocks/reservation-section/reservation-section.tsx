@@ -68,10 +68,13 @@ const ReservationsSection = () => {
   }
 
   return (
-    <section id='reservations' className='py-8 sm:py-16 lg:py-24'>
+    <section id='reservations' className='py-6 sm:py-16 lg:py-6'>
       <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'>
         <div className='mx-auto mb-12 flex max-w-2xl flex-col items-center justify-center space-y-4 text-center sm:mb-16 lg:mb-24'>
-          <Badge variant='outline' className='text-sm font-normal'>
+          <Badge
+            variant='outline'
+            className='border-red-600 px-4 py-1.5 text-lg font-semibold text-red-600 dark:border-red-500 dark:text-red-400'
+          >
             Reservaciones
           </Badge>
           <h2 className='text-2xl font-semibold md:text-3xl lg:text-4xl'>Reserva tu mesa</h2>
@@ -82,13 +85,13 @@ const ReservationsSection = () => {
 
         <div className='grid gap-8 lg:grid-cols-2'>
           {/* Formulario */}
-          <Card className='overflow-hidden rounded-none shadow-none hover:border-primary transition-colors duration-300'>
+          <Card className='hover:border-primary overflow-hidden rounded-none shadow-none transition-colors duration-300'>
             <div className='space-y-6 p-6'>
               <h3 className='text-xl font-semibold'>Información de reserva</h3>
               <Separator />
               <form onSubmit={handleSubmit} className='space-y-4'>
                 <div>
-                  <label htmlFor='name' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='name' className='mb-1 block text-sm font-medium'>
                     Nombre completo *
                   </label>
                   <Input
@@ -98,11 +101,11 @@ const ReservationsSection = () => {
                     placeholder='Juan Pérez'
                     className={errors.name ? 'border-red-500' : ''}
                   />
-                  {errors.name && <p className='text-red-500 text-xs mt-1'>{errors.name}</p>}
+                  {errors.name && <p className='mt-1 text-xs text-red-500'>{errors.name}</p>}
                 </div>
 
                 <div>
-                  <label htmlFor='email' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='email' className='mb-1 block text-sm font-medium'>
                     Email *
                   </label>
                   <Input
@@ -113,11 +116,11 @@ const ReservationsSection = () => {
                     placeholder='juan@ejemplo.com'
                     className={errors.email ? 'border-red-500' : ''}
                   />
-                  {errors.email && <p className='text-red-500 text-xs mt-1'>{errors.email}</p>}
+                  {errors.email && <p className='mt-1 text-xs text-red-500'>{errors.email}</p>}
                 </div>
 
                 <div>
-                  <label htmlFor='phone' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='phone' className='mb-1 block text-sm font-medium'>
                     Teléfono *
                   </label>
                   <Input
@@ -127,12 +130,12 @@ const ReservationsSection = () => {
                     placeholder='+504 1234-5678'
                     className={errors.phone ? 'border-red-500' : ''}
                   />
-                  {errors.phone && <p className='text-red-500 text-xs mt-1'>{errors.phone}</p>}
+                  {errors.phone && <p className='mt-1 text-xs text-red-500'>{errors.phone}</p>}
                 </div>
 
                 <div className='grid gap-4 sm:grid-cols-2'>
                   <div>
-                    <label htmlFor='date' className='block text-sm font-medium mb-1'>
+                    <label htmlFor='date' className='mb-1 block text-sm font-medium'>
                       Fecha *
                     </label>
                     <Input
@@ -142,10 +145,10 @@ const ReservationsSection = () => {
                       onChange={handleChange}
                       className={errors.date ? 'border-red-500' : ''}
                     />
-                    {errors.date && <p className='text-red-500 text-xs mt-1'>{errors.date}</p>}
+                    {errors.date && <p className='mt-1 text-xs text-red-500'>{errors.date}</p>}
                   </div>
                   <div>
-                    <label htmlFor='time' className='block text-sm font-medium mb-1'>
+                    <label htmlFor='time' className='mb-1 block text-sm font-medium'>
                       Hora *
                     </label>
                     <Input
@@ -155,29 +158,31 @@ const ReservationsSection = () => {
                       onChange={handleChange}
                       className={errors.time ? 'border-red-500' : ''}
                     />
-                    {errors.time && <p className='text-red-500 text-xs mt-1'>{errors.time}</p>}
+                    {errors.time && <p className='mt-1 text-xs text-red-500'>{errors.time}</p>}
                   </div>
                 </div>
 
                 <div>
-                  <label htmlFor='guests' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='guests' className='mb-1 block text-sm font-medium'>
                     Número de comensales *
                   </label>
                   <select
                     id='guests'
                     value={formData.guests}
                     onChange={handleChange}
-                    className='w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
+                    className='border-input bg-background ring-offset-background focus-visible:ring-ring w-full rounded-md border px-3 py-2 text-sm focus-visible:ring-2 focus-visible:outline-none'
                   >
-                    {[1,2,3,4,5,6,7,8,9,10].map(num => (
-                      <option key={num} value={num}>{num} {num === 1 ? 'persona' : 'personas'}</option>
+                    {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(num => (
+                      <option key={num} value={num}>
+                        {num} {num === 1 ? 'persona' : 'personas'}
+                      </option>
                     ))}
                   </select>
-                  {errors.guests && <p className='text-red-500 text-xs mt-1'>{errors.guests}</p>}
+                  {errors.guests && <p className='mt-1 text-xs text-red-500'>{errors.guests}</p>}
                 </div>
 
                 <div>
-                  <label htmlFor='message' className='block text-sm font-medium mb-1'>
+                  <label htmlFor='message' className='mb-1 block text-sm font-medium'>
                     Mensaje o requisitos especiales
                   </label>
                   <textarea
@@ -185,7 +190,7 @@ const ReservationsSection = () => {
                     value={formData.message}
                     onChange={handleChange}
                     rows={3}
-                    className='w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
+                    className='border-input bg-background ring-offset-background focus-visible:ring-ring w-full rounded-md border px-3 py-2 text-sm focus-visible:ring-2 focus-visible:outline-none'
                     placeholder='¿Alguna petición especial?'
                   />
                 </div>
@@ -199,11 +204,11 @@ const ReservationsSection = () => {
 
           {/* Información adicional */}
           <div className='space-y-6'>
-            <Card className='overflow-hidden rounded-none shadow-none hover:border-primary transition-colors duration-300'>
+            <Card className='hover:border-primary overflow-hidden rounded-none shadow-none transition-colors duration-300'>
               <div className='space-y-4 p-6'>
                 <h3 className='text-xl font-semibold'>Horario de atención</h3>
                 <Separator />
-                <div className='space-y-2 text-muted-foreground'>
+                <div className='text-muted-foreground space-y-2'>
                   <div className='flex justify-between'>
                     <span>Lunes a Jueves</span>
                     <span>12:00 - 22:00</span>
@@ -220,11 +225,11 @@ const ReservationsSection = () => {
               </div>
             </Card>
 
-            <Card className='overflow-hidden rounded-none shadow-none hover:border-primary transition-colors duration-300'>
+            <Card className='hover:border-primary overflow-hidden rounded-none shadow-none transition-colors duration-300'>
               <div className='space-y-4 p-6'>
                 <h3 className='text-xl font-semibold'>Políticas de reserva</h3>
                 <Separator />
-                <ul className='space-y-2 text-sm text-muted-foreground list-disc pl-4'>
+                <ul className='text-muted-foreground list-disc space-y-2 pl-4 text-sm'>
                   <li>Reserva con al menos 24 horas de anticipación</li>
                   <li>Tiempo de espera máximo: 15 minutos</li>
                   <li>Cancelación sin cargo hasta 2 horas antes</li>

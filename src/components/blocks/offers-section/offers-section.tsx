@@ -24,14 +24,17 @@ const Gallery = ({ galleryImage }: { galleryImage: GalleryImage }) => {
       <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'>
         {/* Header */}
         <div className='mb-12 space-y-4 text-center sm:mb-16 lg:mb-24'>
-          <Badge variant='outline' className='text-sm font-normal'>
-            Ofertas
+          <Badge
+            variant='outline'
+            className='border-red-600 px-4 py-1.5 text-lg font-semibold text-red-600 dark:border-red-500 dark:text-red-400'
+          >
+            Destacados
           </Badge>
 
-          <h2 className='text-2xl font-semibold md:text-3xl lg:text-4xl'>Explora nuestras ofertas</h2>
+          <h2 className='text-2xl font-semibold md:text-3xl lg:text-4xl'>Nuestras joyas catrachas</h2>
 
           <p className='text-muted-foreground text-xl'>
-          No te pierdas de nuestra experiencia, reserva una mesa y acepta el viaje.
+            No te pierdas de nuestra experiencia, reserva una mesa y acepta el viaje.
           </p>
         </div>
 
